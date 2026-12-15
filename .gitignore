@@ -1,0 +1,14 @@
+node_modules
+dist
+.env
+.env.*
+!.env.example
+.dev.vars
+worker/.wrangler
+.wrangler
+playwright-report
+test-results
+.lighthouseci
+.DS_Store
+.claude/
+.vitest

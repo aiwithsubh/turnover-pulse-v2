@@ -1,0 +1,200 @@
+[
+ {
+  "key": "788446218b0db739e253fa9b495e799b1952b83782c8c2f27dbbaf65be923e20",
+  "role": "fast",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\"items\":[{\"id\":\"g_fnd_insp_summit-h011_9_5_claim\",\"why\":\"Ridgeline Chalet 7 has major damage to the glass coffee table top with 5 claim days left.\"},{\"id\":\"g_fnd_insp_lakeside-h073_13_4_2\",\"why\":\"Birch Point 82 has a broken slat on an outdoor lounge chair and only 1 claim day left.\"},{\"id\":\"g_fnd_insp_redwood-h032_13_4_1\",\"why\":\"Foxglove 8 features a cracked toilet tank lid and has 1 claim day left.\"},{\"id\":\"g_fnd_insp_lakeside-h047_9_4_1\",\"why\":\"Maple Landing 11 needs attention for a cracked toilet tank lid with 5 claim days remaining.\"},{\"id\":\"g_fnd_insp_lakeside-h065_11_5_2\",\"why\":\"Birch Point 11 has a cracked toilet tank lid with 3 claim days left.\"},{\"id\":\"g_fnd_insp_redwood-h008_9_6_1\",\"why\":\"Foxglove 2 has a scuffed and dented wall by the door and 5 claim days left.\"},{\"id\":\"g_fnd_insp_lakeside-h057_6_6_1\",\"why\":\"Birch Point 9 shows a scuffed and dented wall by the door with 8 claim days left.\"},{\"id\":\"g_fnd_insp_lakeside-h009_7_6_2\",\"why\":\"Birch Point 50 has a cracked toilet tank lid and 7 claim days remaining.\"},{\"id\":\"g_fnd_insp_redwood-h012_9_7_1\",\"why\":\"Creekside 7 has a chipped edge on the quartz countertop with 5 claim days left.\"},{\"id\":\"g_fnd_insp_lakeside-h095_3_6_2\",\"why\":\"Maple Landing 16 has torn fabric on the upholstered headboard and 11 claim days left.\"}]}",
+  "inputTokens": 978,
+  "outputTokens": 482
+ },
+ {
+  "key": "75fa7966254a690b82c410c2f1b379e4bfa67b206c0efe7b57cca44d56d97e09",
+  "role": "fast",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\"items\":[{\"id\":\"g_fnd_insp_lakeside-h073_13_4_2\",\"why\":\"Birch Point 82 needs attention now due to a broken slat on an outdoor lounge chair with 1 claim day left.\"},{\"id\":\"g_fnd_insp_lakeside-h047_9_4_1\",\"why\":\"Maple Landing 11 requires review for a cracked toilet tank lid with 5 claim days remaining.\"},{\"id\":\"g_fnd_insp_lakeside-h065_11_5_2\",\"why\":\"Birch Point 11 needs inspection for a cracked toilet tank lid with 3 claim days left.\"},{\"id\":\"g_fnd_insp_lakeside-h057_6_6_1\",\"why\":\"Birch Point 9 requires attention for a scuffed and dented wall by the door with 8 claim days left.\"},{\"id\":\"g_fnd_insp_lakeside-h009_7_6_2\",\"why\":\"Birch Point 50 needs review for a cracked toilet tank lid with 7 claim days remaining.\"},{\"id\":\"g_fnd_insp_lakeside-h095_3_6_2\",\"why\":\"Maple Landing 16 requires attention for torn fabric on an upholstered headboard with 11 claim days left.\"},{\"id\":\"g_fnd_insp_lakeside-h054_25_1_2\",\"why\":\"Cedar Shore 12 needs inspection for a cracked toilet tank lid valued at 1350 USD.\"},{\"id\":\"g_fnd_insp_lakeside-h058_23_2_1\",\"why\":\"Heron Bay 65 requires review for 2 cracked toilet tank lids with an estimated cost of 1580 USD.\"},{\"id\":\"g_fnd_insp_lakeside-h073_13_4_1\",\"why\":\"Birch Point 82 needs attention due to a cracked toilet tank lid with 1 claim day left.\"},{\"id\":\"g_fnd_insp_lakeside-h036_15_4_1\",\"why\":\"Willow Dock 6 requires review for a water ring stain on a wooden side table.\"}]}",
+  "inputTokens": 964,
+  "outputTokens": 503
+ },
+ {
+  "key": "378efd74d28d1a0a29c66496618aff7d34e9c070db30788e8ddfb87ea35654cb",
+  "role": "fast",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\"items\":[{\"id\":\"g_fnd_insp_summit-h011_9_5_claim\",\"why\":\"Ridgeline Chalet 7 requires attention due to a major glass coffee table crack with 5 claim days left.\"},{\"id\":\"g_fnd_insp_summit-h132_4_6_1\",\"why\":\"Granite Peak 23 has a moderate water ring stain on a wooden side table with 10 claim days left.\"},{\"id\":\"g_fnd_insp_summit-h038_3_8_1\",\"why\":\"Timberline Cabin 8 features a moderate headboard fabric tear with 11 claim days remaining.\"},{\"id\":\"g_fnd_insp_summit-h258_15_5_2\",\"why\":\"Aspen Hollow 39 needs review for a moderate cracked toilet tank lid.\"},{\"id\":\"g_fnd_insp_summit-h066_11_5_1\",\"why\":\"Aspen Hollow 12 has a water ring stain on a wooden side table with 3 claim days left.\"},{\"id\":\"g_fnd_insp_summit-h215_27_2_1\",\"why\":\"Powder Run 32 requires triage for a moderate cracked toilet tank lid.\"},{\"id\":\"g_fnd_insp_summit-h298_22_3_2\",\"why\":\"Aspen Hollow 335 shows a moderate water ring stain on a wooden side table.\"},{\"id\":\"g_fnd_insp_summit-h132_7_5_2\",\"why\":\"Granite Peak 23 has a broken outdoor lounge chair slat with 7 claim days left.\"},{\"id\":\"g_fnd_insp_summit-h272_0_7_2\",\"why\":\"Alpine Rest 40 requires cleaning attention for an unmade guest bedroom bed.\"},{\"id\":\"g_fnd_insp_summit-h256_17_3_1\",\"why\":\"Alpine Rest 287 has a chipped edge on the quartz countertop.\"}]}",
+  "inputTokens": 926,
+  "outputTokens": 462
+ },
+ {
+  "key": "9a71c4dea10e2e9b4e2eab829111ca12446b1f6a99904e83bc0e196002d52e10",
+  "role": "fast",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\"items\":[{\"id\":\"g_fnd_insp_gulf-h008_3_6_2\",\"why\":\"Marina View 2 requires attention now due to a moderate damage finding of a broken slat on an outdoor lounge chair with 11 claim days left.\"}]}",
+  "inputTokens": 224,
+  "outputTokens": 59
+ },
+ {
+  "key": "0b7f1cec61854bd09b9ead8cdd90f7ad5128a24dd858b8b010ed869e54b38393",
+  "role": "fast",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\"items\":[{\"id\":\"g_fnd_insp_pine-h010_28_2_1\",\"why\":\"Pine Knoll 2 requires attention due to a cracked toilet tank lid in the bathroom with moderate severity and an estimated cost of 650 dollars.\"},{\"id\":\"g_fnd_insp_pine-h018_28_1_2\",\"why\":\"Pine Knoll 7 needs review for a chipped edge on the quartz countertop in the kitchen, rated moderate severity at 570 dollars.\"},{\"id\":\"g_fnd_insp_pine-h004_5_5_1\",\"why\":\"Anchor House 1 has a broken slat on an outdoor lounge chair on the patio with 9 claim days left.\"},{\"id\":\"g_fnd_insp_pine-h001_0_8_2\",\"why\":\"Harbor Light 1 features a lost child jacket on the sofa in the living room valued at 150 dollars.\"},{\"id\":\"g_fnd_insp_pine-h004_5_5_2\",\"why\":\"Anchor House 1 has a lost toiletry bag left on the vanity in the bathroom valued at 140 dollars.\"},{\"id\":\"g_fnd_insp_pine-h023_2_7_2\",\"why\":\"Lighthouse Row 5 requires attention for a phone charger left plugged in by the bed in the primary bedroom.\"},{\"id\":\"g_fnd_insp_pine-h055_26_1_2\",\"why\":\"Lighthouse Row 7 needs cleaning in the bathroom due to hair visible in the shower drain.\"},{\"id\":\"g_fnd_insp_pine-h029_14_5_2\",\"why\":\"Spruce Lane 5 has a water ring stain on the wooden side table in the living room valued at 430 dollars.\"},{\"id\":\"g_fnd_insp_pine-h039_25_2_1\",\"why\":\"Lighthouse Row 9 features torn fabric on the upholstered headboard in the primary bedroom valued at 190 dollars.\"}]}",
+  "inputTokens": 803,
+  "outputTokens": 457
+ },
+ {
+  "key": "27e77ecf229bbf4bc2dc2c859ed61a7a68b330a0c7bece24363650125f36b17a",
+  "role": "fast",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\"items\":[{\"id\":\"g_fnd_insp_redwood-h032_13_4_1\",\"why\":\"Foxglove 8 requires immediate attention because it has 1 claim day left for a cracked toilet tank lid estimated at 1040 dollars.\"},{\"id\":\"g_fnd_insp_redwood-h008_9_6_1\",\"why\":\"Foxglove 2 needs review due to a scuffed and dented wall by the door with 5 claim days remaining and an estimated cost of 1330 dollars.\"},{\"id\":\"g_fnd_insp_redwood-h012_9_7_1\",\"why\":\"Creekside 7 has 5 claim days left for a chipped edge on the quartz countertop estimated at 1170 dollars.\"},{\"id\":\"g_fnd_insp_redwood-h025_9_4_2\",\"why\":\"Sequoia Cabin 28 requires review because it has 5 claim days left for torn fabric on the upholstered headboard valued at 720 dollars.\"},{\"id\":\"g_fnd_insp_redwood-h012_28_1_1\",\"why\":\"Creekside 7 needs attention for a cracked toilet tank lid in the bathroom with an estimated cost of 1390 dollars.\"},{\"id\":\"g_fnd_insp_redwood-h055_16_4_1\",\"why\":\"Mistwood 7 requires triage for a water ring stain on the wooden side table estimated at 1080 dollars.\"},{\"id\":\"g_fnd_insp_redwood-h046_11_5_1\",\"why\":\"Ridge Nest 51 has 3 claim days left to address a scuffed and dented wall by the door estimated at 440 dollars.\"},{\"id\":\"g_fnd_insp_redwood-h045_16_4_2\",\"why\":\"Hollow Oak 9 requires attention for a water ring stain on the wooden side table estimated at 830 dollars.\"},{\"id\":\"g_fnd_insp_redwood-h081_25_2_1\",\"why\":\"Sequoia Cabin 15 needs review for a chipped edge on the quartz countertop estimated at 720 dollars.\"},{\"id\":\"g_fnd_insp_redwood-h023_10_5_2\",\"why\":\"Mistwood 5 has 4 claim days left for a water ring stain on the wooden side table valued at 210 dollars.\"}]}",
+  "inputTokens": 941,
+  "outputTokens": 559
+ },
+ {
+  "key": "69f43dc1921d95f8bee557e4bd796a8d5c9c58272b10ebeaeb1d9e638e77fec3",
+  "role": "fast",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\"items\":[{\"id\":\"g_fnd_insp_desert-h037_11_5_2\",\"why\":\"Sunset Adobe 41 requires attention due to torn fabric on the upholstered headboard in the primary bedroom.\"},{\"id\":\"g_fnd_insp_desert-h041_8_6_1\",\"why\":\"Mesa Casita 12 needs attention for torn fabric on the upholstered headboard in the primary bedroom.\"},{\"id\":\"g_fnd_insp_desert-h026_17_4_1\",\"why\":\"Saguaro Villa 9 requires attention because a toiletry bag was left on the vanity in the bathroom.\"},{\"id\":\"g_fnd_insp_desert-h040_6_7_1\",\"why\":\"Red Rock Retreat 5 needs attention due to dust on the TV console in the living room.\"},{\"id\":\"g_fnd_insp_desert-h038_11_5_1\",\"why\":\"Dry Creek 8 requires attention because crumbs were left inside the toaster oven in the kitchen.\"},{\"id\":\"g_fnd_insp_desert-h037_2_7_2\",\"why\":\"Sunset Adobe 41 needs attention as a toiletry bag was left on the vanity in the bathroom.\"},{\"id\":\"g_fnd_insp_desert-h009_19_3_2\",\"why\":\"Mesa Casita 4 requires attention due to dust on the TV console in the living room.\"},{\"id\":\"g_fnd_insp_desert-h001_7_5_2\",\"why\":\"Mesa Casita 1 needs attention because a toiletry bag was left on the vanity in the bathroom.\"},{\"id\":\"g_fnd_insp_desert-h029_5_8_2\",\"why\":\"Sunset Adobe 5 requires attention for a water ring stain on the wooden side table in the living room.\"},{\"id\":\"g_fnd_insp_desert-h014_10_5_1\",\"why\":\"Dry Creek 9 needs attention due to a water ring stain on the wooden side table in the living room.\"}]}",
+  "inputTokens": 890,
+  "outputTokens": 466
+ },
+ {
+  "key": "fc687e4a22fc3697814b5ac2855ab0a348f217d54d44195b98d0e4959352e476",
+  "role": "draft",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\"message\":\"Jake, out of 29 inspections, 11 cleans were too short and 10 had misses in the past 30 days. The expectation is that all cleans meet our quality standards. Please ensure Bathroom: shower glass streak-free is fully completed every time, and the property manager will follow up with you.\",\"citedSteps\":[\"Bathroom: shower glass streak-free\"]}",
+  "inputTokens": 327,
+  "outputTokens": 81
+ },
+ {
+  "key": "b0b80588ae45b1bdcd2876349de7e528f7bd0580e3004a9f799077635ffbb20f",
+  "role": "draft",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\"message\":\"Hola Javier. Las ultimas 44 inspecciones muestran que 20 revisiones tuvieron detalles pendientes. Por favor asegurese de que Kitchen: dishwasher emptied. El administrador de la propiedad hara un seguimiento.\",\"citedSteps\":[\"Kitchen: dishwasher emptied\"]}",
+  "inputTokens": 322,
+  "outputTokens": 56
+ },
+ {
+  "key": "31ea1fb5fb7851eac4aa2f1efa3d6ccf0c5a672756a690e6f8bcb208b053a3ce",
+  "role": "draft",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\"message\":\"Hi Nate, over the last 30 inspections, 18 had missed items. Please ensure Entry: welcome guide on table is completed every time. The property manager will follow up with you.\",\"citedSteps\":[\"Entry: welcome guide on table\"]}",
+  "inputTokens": 326,
+  "outputTokens": 54
+ },
+ {
+  "key": "2e275d57b52afd68bdf2e6b8a17c48d7ffd75701c9de65bbdb385387c1e1b113",
+  "role": "draft",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\"message\":\"Hola María, en las recientes 28 inspecciones de los 30 días, se han notado áreas de oportunidad. Por favor, asegúrate de cumplir con el siguiente estándar: Kitchen: dishwasher emptied. El administrador de la propiedad hará un seguimiento de esto. Gracias por tu atención.\",\"citedSteps\":[\"Kitchen: dishwasher emptied\"]}",
+  "inputTokens": 319,
+  "outputTokens": 71
+ },
+ {
+  "key": "dcff0354da721eefed820509aa14b1e204578131a9873cfed37f61b0142a4d0e",
+  "role": "draft",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\"message\":\"Hola Carlos, necesitamos asegurar que todas las tareas se completen correctamente en cada servicio. Recuerda realizar siempre este paso: Kitchen: counters wiped. El administrador de la propiedad hará un seguimiento contigo.\",\"citedSteps\":[\"Kitchen: counters wiped\"]}",
+  "inputTokens": 320,
+  "outputTokens": 51
+ },
+ {
+  "key": "18cd86bb5c2fe79d09289d14793088bce941fc7b8e457c722d60f78386abd77c",
+  "role": "draft",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\"message\":\"Brandon, inspection recordings over the last 30 days show 15 inspections with misses. Please ensure this step is completed: Bathroom: towels replaced. The property manager will follow up.\",\"citedSteps\":[\"Bathroom: towels replaced\"]}",
+  "inputTokens": 324,
+  "outputTokens": 50
+ },
+ {
+  "key": "73ce0f1cbc579afba14578dde4fc1b879fa6889e7793f1d770cb7257b7626c53",
+  "role": "draft",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\"message\":\"Hola Andrés, ¡gracias por tu excelente trabajo en las últimas 43 inspecciones! Para seguir mejorando, recuerda cuidar este detalle: Kitchen: dishwasher emptied. ¡Buen trabajo!\",\"citedSteps\":[\"Kitchen: dishwasher emptied\"]}",
+  "inputTokens": 324,
+  "outputTokens": 50
+ },
+ {
+  "key": "f25acd42da4f44e6ecbfc1c90b80a7a10333851e84ae06edc6b5ceb35baecba7",
+  "role": "draft",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\"message\":\"Carmen, por favor asegúrate de cumplir con todos los estándares. Es necesario que se complete el paso Kitchen: dishwasher emptied en cada servicio. La administración dará seguimiento a este asunto.\",\"citedSteps\":[\"Kitchen: dishwasher emptied\"]}",
+  "inputTokens": 319,
+  "outputTokens": 48
+ },
+ {
+  "key": "268cddfb1322497ea3ba396c3c70cbc7bb05658d054e1f99888e369202eab116",
+  "role": "draft",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\"message\":\"Hi Lily, thank you for all your hard work over the last 30 inspections. To keep our high standards consistent, please make sure Bathroom: towels replaced is always checked on every turn. Your dedication is truly appreciated by the team!\",\"citedSteps\":[\"Bathroom: towels replaced\"]}",
+  "inputTokens": 322,
+  "outputTokens": 60
+ },
+ {
+  "key": "547197915e30dce9d75d7164e3915ebc18f91f9058504be5ceec524e35064c49",
+  "role": "reasoning",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "text": "{\"items\":[{\"id\":\"upload_low_bandwidth\",\"summary\":\"Three customers covering 140 homes filed four requests about upload failures, with the latest report 3 days ago within a 30‑day window.\",\"fix\":\"Add robust retry and low‑bandwidth upload support to the client.\"},{\"id\":\"slack_unmapped\",\"summary\":\"Three accounts with three homes submitted three requests about Slack alerts missing, most recent 2 days ago.\",\"fix\":\"Update the integration to map the renamed Slack channel and verify alert routing.\"},{\"id\":\"task_link_missing\",\"summary\":\"Two customers spanning 65 homes reported two requests that new task types lack inspection links, latest 4 days ago.\",\"fix\":\"Add the recording link field to the Deep Clean and Turnover Plus task types in the task configuration.\"},{\"id\":\"lighting_false_positive\",\"summary\":\"Two accounts covering 13 homes raised three requests about lighting‑induced false positives, most recent 10 days ago.\",\"fix\":\"Adjust the vision model thresholds to ignore low‑light shadows.\"}]}",
+  "inputTokens": 1546,
+  "outputTokens": 900
+ },
+ {
+  "key": "46823af52bbb71cdc01db18fae5a3d0c0e0b7e6b67c493bd0bf92ebc8892c794",
+  "role": "draft",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\"answer\":\"Lakeside had 26 failed inspections in the last 7 days. These failures were categorized as analysis failed, inspection could not be completed, analysis cancelled, or inspection too short.\",\"citations\":[\"acct:lakeside:failures\"]}",
+  "inputTokens": 486,
+  "outputTokens": 53
+ },
+ {
+  "key": "4cf15f3798d11cb0f597c14bc29b5e4bc665e4470753805984e16aa678b4172e",
+  "role": "draft",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\"answer\":\"To fix an unmapped Slack channel, open the account integration profile, pick the department, and choose the correct channel. Make sure to ask the ops lead for the channel name first, and then send a test alert to confirm it lands there.\",\"citations\":[\"slack-unmapped#2\"]}",
+  "inputTokens": 446,
+  "outputTokens": 62
+ },
+ {
+  "key": "ba8d2dca9d11705a28c47ce0ba8ff82633dc0d474198d4238b13942925706d14",
+  "role": "draft",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\"answer\":\"An evidence packet should include the property, guest stay dates, finding and room, severity, video timestamp, before and after photos, estimated cost, and the inspection and finding ids. This packet must be sent to the ops lead with the deadline.\",\"citations\":[\"claim-window#2\"]}",
+  "inputTokens": 447,
+  "outputTokens": 61
+ },
+ {
+  "key": "5e67c08ffe45c63acd247acd23af3c83a8ad87c0aac5e343a63c4913285d317d",
+  "role": "draft",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\"answer\":\"Recordings fail to upload because the home has weak wifi or cellular signal, even when the cleaner did everything right. When these failures cluster across several customers in rural or low-signal areas, it is treated as a product issue.\",\"citations\":[\"low-bandwidth#1\",\"low-bandwidth#2\"]}",
+  "inputTokens": 429,
+  "outputTokens": 64
+ },
+ {
+  "key": "b510502548b5a67b92e372e1f7c4f8418f1aeb67fabbb5f5b0a101de3ff0e257",
+  "role": "fast",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "text": "{\"query\":\"capital france\"}",
+  "inputTokens": 77,
+  "outputTokens": 6
+ }
+]
