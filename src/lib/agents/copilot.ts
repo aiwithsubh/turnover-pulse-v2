@@ -67,7 +67,8 @@ export function checkAnswer(answer: string, citations: string[], passages: Passa
   if (t.length < 20) return 'too_short';
   if (t.length > 1200) return 'too_long';
   if (URL_RE.test(t)) return 'url';
-  if (MARKUP_RE.test(t)) return 'markup';
+  // API paths in the guide carry {workspace_id}-style placeholders; a plain identifier in braces is not markup.
+  if (MARKUP_RE.test(t.replace(/\{[A-Za-z_][A-Za-z0-9_]*\}/g, ''))) return 'markup';
   if (containsPii(t)) return 'pii';
   if (scanInjection(t).flagged) return 'instruction_echo';
   if (citations.length === 0) return 'no_citation';

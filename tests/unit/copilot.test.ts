@@ -123,6 +123,10 @@ describe('checkAnswer', () => {
   const passages = [{ id: 'claim-window#1', title: 't', text: 'Claim within 14 days of detection.', source: 's', kind: 'runbook' as const }];
   it('accepts a grounded cited answer and rejects invented numbers, unknown sources and no citation', () => {
     expect(checkAnswer('You can claim within 14 days of detection.', ['claim-window#1'], passages, 'q')).toBeNull();
+    const api = [{ id: 'cancel#1', title: 't', text: 'POST /v1/workspaces/{workspace_id}/cancel pauses the workspace.', source: 's', kind: 'runbook' as const }];
+    expect(checkAnswer('Call POST /v1/workspaces/{workspace_id}/cancel to pause the workspace.', ['cancel#1'], api, 'q')).toBeNull();
+    expect(checkAnswer('You can claim within 14 days of detection. {"a": 1}', ['claim-window#1'], passages, 'q')).toBe('markup');
+    expect(checkAnswer('You can claim within 14 days of detection. <b>now</b>', ['claim-window#1'], passages, 'q')).toBe('markup');
     expect(checkAnswer('You can claim within 21 days of detection.', ['claim-window#1'], passages, 'q')).toContain('invented_number');
     expect(checkAnswer('You can claim within 14 days of detection.', ['other#1'], passages, 'q')).toBe('unknown_citation');
     expect(checkAnswer('You can claim within 14 days of detection.', [], passages, 'q')).toBe('no_citation');
